@@ -17,14 +17,14 @@
 </defs>
 <rect width="1000" height="340" rx="6" fill="#1a1b27"/>
 <text x="56" y="40" fill="#70a5fd" font-size="20" font-weight="600">sokpichdev's Contribution Graph</text>
-<text x="56" y="64" fill="#565f89" font-size="13">Last 31 days · Oct 31 – Nov 30, 2026</text>
-<text x="968" y="40" text-anchor="end" fill="#a9b1d6" font-size="18" font-weight="600">1</text>
+<text x="56" y="64" fill="#565f89" font-size="13">Last 31 days · Nov 01 – Dec 01, 2026</text>
+<text x="968" y="40" text-anchor="end" fill="#a9b1d6" font-size="18" font-weight="600">0</text>
 <text x="968" y="62" text-anchor="end" fill="#565f89" font-size="12">Streak</text>
 <text x="858" y="40" text-anchor="end" fill="#a9b1d6" font-size="18" font-weight="600">39</text>
 <text x="858" y="62" text-anchor="end" fill="#565f89" font-size="12">Best day</text>
-<text x="748" y="40" text-anchor="end" fill="#a9b1d6" font-size="18" font-weight="600">29</text>
+<text x="748" y="40" text-anchor="end" fill="#a9b1d6" font-size="18" font-weight="600">28</text>
 <text x="748" y="62" text-anchor="end" fill="#565f89" font-size="12">Active days</text>
-<text x="638" y="40" text-anchor="end" fill="#a9b1d6" font-size="18" font-weight="600">313</text>
+<text x="638" y="40" text-anchor="end" fill="#a9b1d6" font-size="18" font-weight="600">300</text>
 <text x="638" y="62" text-anchor="end" fill="#565f89" font-size="12">Total</text>
 <line x1="56" y1="292.0" x2="968" y2="292.0" stroke="#2a2e45" stroke-dasharray="0"/>
 <text x="44" y="296.0" text-anchor="end" fill="#565f89" font-size="11">0</text>
@@ -36,50 +36,50 @@
 <text x="44" y="146.0" text-anchor="end" fill="#565f89" font-size="11">30</text>
 <line x1="56" y1="92.0" x2="968" y2="92.0" stroke="#2a2e45" stroke-dasharray="3 4"/>
 <text x="44" y="96.0" text-anchor="end" fill="#565f89" font-size="11">40</text>
-<text x="56.0" y="314" text-anchor="middle" fill="#565f89" font-size="11">31</text>
-<text x="147.2" y="314" text-anchor="middle" fill="#565f89" font-size="11">3</text>
-<text x="238.4" y="314" text-anchor="middle" fill="#565f89" font-size="11">6</text>
-<text x="329.6" y="314" text-anchor="middle" fill="#565f89" font-size="11">9</text>
-<text x="420.8" y="314" text-anchor="middle" fill="#565f89" font-size="11">12</text>
-<text x="512.0" y="314" text-anchor="middle" fill="#565f89" font-size="11">15</text>
-<text x="603.2" y="314" text-anchor="middle" fill="#565f89" font-size="11">18</text>
-<text x="694.4" y="314" text-anchor="middle" fill="#565f89" font-size="11">21</text>
-<text x="785.6" y="314" text-anchor="middle" fill="#565f89" font-size="11">24</text>
-<text x="876.8" y="314" text-anchor="middle" fill="#565f89" font-size="11">27</text>
-<text x="968.0" y="314" text-anchor="middle" fill="#565f89" font-size="11">30</text>
-<path class="fade" d="M56.0,227.0 C61.1,229.5 76.3,240.3 86.4,242.0 C96.5,243.7 106.7,247.0 116.8,237.0 C126.9,227.0 137.1,173.7 147.2,182.0 C157.3,190.3 167.5,271.2 177.6,287.0 C187.7,302.8 197.9,282.0 208.0,277.0 C218.1,272.0 228.3,256.2 238.4,257.0 C248.5,257.8 258.7,307.0 268.8,282.0 C278.9,257.0 289.1,123.7 299.2,107.0 C309.3,90.3 319.5,153.7 329.6,182.0 C339.7,210.3 349.9,259.5 360.0,277.0 C370.1,294.5 380.3,310.3 390.4,287.0 C400.5,263.7 410.7,137.0 420.8,137.0 C430.9,137.0 441.1,262.8 451.2,287.0 C461.3,311.2 471.5,288.7 481.6,282.0 C491.7,275.3 501.9,253.7 512.0,247.0 C522.1,240.3 532.3,244.5 542.4,242.0 C552.5,239.5 562.7,232.8 572.8,232.0 C582.9,231.2 593.1,228.7 603.2,237.0 C613.3,245.3 623.5,274.5 633.6,282.0 C643.7,289.5 653.9,294.5 664.0,282.0 C674.1,269.5 684.3,212.0 694.4,207.0 C704.5,202.0 714.7,253.7 724.8,252.0 C734.9,250.3 745.1,194.5 755.2,197.0 C765.3,199.5 775.5,283.7 785.6,267.0 C795.7,250.3 805.9,101.2 816.0,97.0 C826.1,92.8 836.3,211.2 846.4,242.0 C856.5,272.8 866.7,273.7 876.8,282.0 C886.9,290.3 897.1,290.3 907.2,292.0 C917.3,293.7 927.5,292.8 937.6,292.0 C947.7,291.2 962.9,287.8 968.0,287.0 L968.0,292 L56.0,292 Z" fill="url(#area)"/>
-<path class="line" d="M56.0,227.0 C61.1,229.5 76.3,240.3 86.4,242.0 C96.5,243.7 106.7,247.0 116.8,237.0 C126.9,227.0 137.1,173.7 147.2,182.0 C157.3,190.3 167.5,271.2 177.6,287.0 C187.7,302.8 197.9,282.0 208.0,277.0 C218.1,272.0 228.3,256.2 238.4,257.0 C248.5,257.8 258.7,307.0 268.8,282.0 C278.9,257.0 289.1,123.7 299.2,107.0 C309.3,90.3 319.5,153.7 329.6,182.0 C339.7,210.3 349.9,259.5 360.0,277.0 C370.1,294.5 380.3,310.3 390.4,287.0 C400.5,263.7 410.7,137.0 420.8,137.0 C430.9,137.0 441.1,262.8 451.2,287.0 C461.3,311.2 471.5,288.7 481.6,282.0 C491.7,275.3 501.9,253.7 512.0,247.0 C522.1,240.3 532.3,244.5 542.4,242.0 C552.5,239.5 562.7,232.8 572.8,232.0 C582.9,231.2 593.1,228.7 603.2,237.0 C613.3,245.3 623.5,274.5 633.6,282.0 C643.7,289.5 653.9,294.5 664.0,282.0 C674.1,269.5 684.3,212.0 694.4,207.0 C704.5,202.0 714.7,253.7 724.8,252.0 C734.9,250.3 745.1,194.5 755.2,197.0 C765.3,199.5 775.5,283.7 785.6,267.0 C795.7,250.3 805.9,101.2 816.0,97.0 C826.1,92.8 836.3,211.2 846.4,242.0 C856.5,272.8 866.7,273.7 876.8,282.0 C886.9,290.3 897.1,290.3 907.2,292.0 C917.3,293.7 927.5,292.8 937.6,292.0 C947.7,291.2 962.9,287.8 968.0,287.0" fill="none" stroke="url(#stroke)" stroke-width="2.5" stroke-linecap="round"/>
+<text x="56.0" y="314" text-anchor="middle" fill="#565f89" font-size="11">1</text>
+<text x="147.2" y="314" text-anchor="middle" fill="#565f89" font-size="11">4</text>
+<text x="238.4" y="314" text-anchor="middle" fill="#565f89" font-size="11">7</text>
+<text x="329.6" y="314" text-anchor="middle" fill="#565f89" font-size="11">10</text>
+<text x="420.8" y="314" text-anchor="middle" fill="#565f89" font-size="11">13</text>
+<text x="512.0" y="314" text-anchor="middle" fill="#565f89" font-size="11">16</text>
+<text x="603.2" y="314" text-anchor="middle" fill="#565f89" font-size="11">19</text>
+<text x="694.4" y="314" text-anchor="middle" fill="#565f89" font-size="11">22</text>
+<text x="785.6" y="314" text-anchor="middle" fill="#565f89" font-size="11">25</text>
+<text x="876.8" y="314" text-anchor="middle" fill="#565f89" font-size="11">28</text>
+<text x="968.0" y="314" text-anchor="middle" fill="#565f89" font-size="11">1</text>
+<path class="fade" d="M56.0,242.0 C61.1,241.2 76.3,247.0 86.4,237.0 C96.5,227.0 106.7,173.7 116.8,182.0 C126.9,190.3 137.1,271.2 147.2,287.0 C157.3,302.8 167.5,282.0 177.6,277.0 C187.7,272.0 197.9,256.2 208.0,257.0 C218.1,257.8 228.3,307.0 238.4,282.0 C248.5,257.0 258.7,123.7 268.8,107.0 C278.9,90.3 289.1,153.7 299.2,182.0 C309.3,210.3 319.5,259.5 329.6,277.0 C339.7,294.5 349.9,310.3 360.0,287.0 C370.1,263.7 380.3,137.0 390.4,137.0 C400.5,137.0 410.7,262.8 420.8,287.0 C430.9,311.2 441.1,288.7 451.2,282.0 C461.3,275.3 471.5,253.7 481.6,247.0 C491.7,240.3 501.9,244.5 512.0,242.0 C522.1,239.5 532.3,232.8 542.4,232.0 C552.5,231.2 562.7,228.7 572.8,237.0 C582.9,245.3 593.1,274.5 603.2,282.0 C613.3,289.5 623.5,294.5 633.6,282.0 C643.7,269.5 653.9,212.0 664.0,207.0 C674.1,202.0 684.3,253.7 694.4,252.0 C704.5,250.3 714.7,194.5 724.8,197.0 C734.9,199.5 745.1,283.7 755.2,267.0 C765.3,250.3 775.5,101.2 785.6,97.0 C795.7,92.8 805.9,211.2 816.0,242.0 C826.1,272.8 836.3,273.7 846.4,282.0 C856.5,290.3 866.7,290.3 876.8,292.0 C886.9,293.7 897.1,292.8 907.2,292.0 C917.3,291.2 927.5,287.0 937.6,287.0 C947.7,287.0 962.9,291.2 968.0,292.0 L968.0,292 L56.0,292 Z" fill="url(#area)"/>
+<path class="line" d="M56.0,242.0 C61.1,241.2 76.3,247.0 86.4,237.0 C96.5,227.0 106.7,173.7 116.8,182.0 C126.9,190.3 137.1,271.2 147.2,287.0 C157.3,302.8 167.5,282.0 177.6,277.0 C187.7,272.0 197.9,256.2 208.0,257.0 C218.1,257.8 228.3,307.0 238.4,282.0 C248.5,257.0 258.7,123.7 268.8,107.0 C278.9,90.3 289.1,153.7 299.2,182.0 C309.3,210.3 319.5,259.5 329.6,277.0 C339.7,294.5 349.9,310.3 360.0,287.0 C370.1,263.7 380.3,137.0 390.4,137.0 C400.5,137.0 410.7,262.8 420.8,287.0 C430.9,311.2 441.1,288.7 451.2,282.0 C461.3,275.3 471.5,253.7 481.6,247.0 C491.7,240.3 501.9,244.5 512.0,242.0 C522.1,239.5 532.3,232.8 542.4,232.0 C552.5,231.2 562.7,228.7 572.8,237.0 C582.9,245.3 593.1,274.5 603.2,282.0 C613.3,289.5 623.5,294.5 633.6,282.0 C643.7,269.5 653.9,212.0 664.0,207.0 C674.1,202.0 684.3,253.7 694.4,252.0 C704.5,250.3 714.7,194.5 724.8,197.0 C734.9,199.5 745.1,283.7 755.2,267.0 C765.3,250.3 775.5,101.2 785.6,97.0 C795.7,92.8 805.9,211.2 816.0,242.0 C826.1,272.8 836.3,273.7 846.4,282.0 C856.5,290.3 866.7,290.3 876.8,292.0 C886.9,293.7 897.1,292.8 907.2,292.0 C917.3,291.2 927.5,287.0 937.6,287.0 C947.7,287.0 962.9,291.2 968.0,292.0" fill="none" stroke="url(#stroke)" stroke-width="2.5" stroke-linecap="round"/>
 <g class="fade">
-<circle cx="56.0" cy="227.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Oct 31: 13</title></circle>
-<circle cx="86.4" cy="242.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 01: 10</title></circle>
-<circle cx="116.8" cy="237.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 02: 11</title></circle>
-<circle cx="147.2" cy="182.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 03: 22</title></circle>
-<circle cx="177.6" cy="287.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 04: 1</title></circle>
-<circle cx="208.0" cy="277.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 05: 3</title></circle>
-<circle cx="238.4" cy="257.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 06: 7</title></circle>
-<circle cx="268.8" cy="282.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 07: 2</title></circle>
-<circle cx="299.2" cy="107.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 08: 37</title></circle>
-<circle cx="329.6" cy="182.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 09: 22</title></circle>
-<circle cx="360.0" cy="277.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 10: 3</title></circle>
-<circle cx="390.4" cy="287.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 11: 1</title></circle>
-<circle cx="420.8" cy="137.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 12: 31</title></circle>
-<circle cx="451.2" cy="287.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 13: 1</title></circle>
-<circle cx="481.6" cy="282.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 14: 2</title></circle>
-<circle cx="512.0" cy="247.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 15: 9</title></circle>
-<circle cx="542.4" cy="242.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 16: 10</title></circle>
-<circle cx="572.8" cy="232.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 17: 12</title></circle>
-<circle cx="603.2" cy="237.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 18: 11</title></circle>
-<circle cx="633.6" cy="282.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 19: 2</title></circle>
-<circle cx="664.0" cy="282.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 20: 2</title></circle>
-<circle cx="694.4" cy="207.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 21: 17</title></circle>
-<circle cx="724.8" cy="252.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 22: 8</title></circle>
-<circle cx="755.2" cy="197.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 23: 19</title></circle>
-<circle cx="785.6" cy="267.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 24: 5</title></circle>
-<circle cx="816.0" cy="97.0" r="4" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 25: 39</title></circle>
-<circle cx="846.4" cy="242.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 26: 10</title></circle>
-<circle cx="876.8" cy="282.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 27: 2</title></circle>
-<circle cx="907.2" cy="292.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 28: 0</title></circle>
-<circle cx="937.6" cy="292.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 29: 0</title></circle>
-<circle cx="968.0" cy="287.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 30: 1</title></circle>
+<circle cx="56.0" cy="242.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 01: 10</title></circle>
+<circle cx="86.4" cy="237.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 02: 11</title></circle>
+<circle cx="116.8" cy="182.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 03: 22</title></circle>
+<circle cx="147.2" cy="287.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 04: 1</title></circle>
+<circle cx="177.6" cy="277.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 05: 3</title></circle>
+<circle cx="208.0" cy="257.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 06: 7</title></circle>
+<circle cx="238.4" cy="282.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 07: 2</title></circle>
+<circle cx="268.8" cy="107.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 08: 37</title></circle>
+<circle cx="299.2" cy="182.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 09: 22</title></circle>
+<circle cx="329.6" cy="277.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 10: 3</title></circle>
+<circle cx="360.0" cy="287.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 11: 1</title></circle>
+<circle cx="390.4" cy="137.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 12: 31</title></circle>
+<circle cx="420.8" cy="287.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 13: 1</title></circle>
+<circle cx="451.2" cy="282.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 14: 2</title></circle>
+<circle cx="481.6" cy="247.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 15: 9</title></circle>
+<circle cx="512.0" cy="242.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 16: 10</title></circle>
+<circle cx="542.4" cy="232.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 17: 12</title></circle>
+<circle cx="572.8" cy="237.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 18: 11</title></circle>
+<circle cx="603.2" cy="282.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 19: 2</title></circle>
+<circle cx="633.6" cy="282.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 20: 2</title></circle>
+<circle cx="664.0" cy="207.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 21: 17</title></circle>
+<circle cx="694.4" cy="252.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 22: 8</title></circle>
+<circle cx="724.8" cy="197.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 23: 19</title></circle>
+<circle cx="755.2" cy="267.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 24: 5</title></circle>
+<circle cx="785.6" cy="97.0" r="4" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 25: 39</title></circle>
+<circle cx="816.0" cy="242.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 26: 10</title></circle>
+<circle cx="846.4" cy="282.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 27: 2</title></circle>
+<circle cx="876.8" cy="292.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 28: 0</title></circle>
+<circle cx="907.2" cy="292.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 29: 0</title></circle>
+<circle cx="937.6" cy="287.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Nov 30: 1</title></circle>
+<circle cx="968.0" cy="292.0" r="2.5" fill="#1a1b27" stroke="#58a6ff" stroke-width="2"><title>Dec 01: 0</title></circle>
 </g>
 </svg>
